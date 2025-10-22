@@ -8,8 +8,5 @@
         <outputRelativeToContentRoot value="true" />
       </profile>
     </annotationProcessing>
-    <bytecodeTargetLevel>
-      <module name="Persistencia" target="25" />
-    </bytecodeTargetLevel>
   </component>
 </project>
